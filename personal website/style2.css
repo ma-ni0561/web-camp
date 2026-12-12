@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: lightyellow;
+}
+/* header and navigation bar css */
+header{
+    background-color: lightpink;
+    padding: 20px 8%;
+}
+.logo{
+    color: white;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.nav-links a:hover{
+    color: lightblue;
+}
+/* hero section css */
+.hero{
+    padding:60px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero-content{
+    max-width: 550px;
+}
+.welcome{
+    color: lightblue;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+.hero-content h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.hero-content span{
+    color: lightblue;
+}
+.hero-content h2{
+    margin-bottom: 15px;
+}
+.hero-content p{
+    margin-bottom: 35px;
+}
+.btn{
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    background-color: lightblue;
+}
+.hero-content a:hover{
+    background-color: lightpink;
+}
+img{
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+}
