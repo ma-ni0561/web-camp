@@ -71,10 +71,111 @@ header{
     background-color: lightblue;
 }
 .hero-content a:hover{
-    background-color: lightpink;
+    background-color: lightcoral;
 }
 img{
     border-radius: 50%;
     width: 300px;
     height: 300px;
+}
+/* about section css */
+.about{
+    text-align: center;
+    background-color: lightpink;
+}
+.about p{
+    max-width: 750px;
+    margin: auto;
+}
+/* skills section css */
+.skills{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.skill{
+    background-color: lightblue;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 1px solid white;
+}
+/* project code css */
+.projects{
+    background-color: lightblue;
+    text-align: center;
+}
+.section-description{
+    margin-bottom: 30px;
+}
+.project-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.project-card{
+    background-color: lightpink;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e4b7db;
+    text-align: left;
+}
+.project-card h3{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+.project-card a:hover{
+    text-decoration: none;
+
+}
+.btn{
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    background-color: lightblue;
+}
+.project-card a:hover{
+    background-color: lightcoral;
+}
+/* contact section css */
+.contact{
+    text-align: center;
+}
+.contact p{
+    margin-bottom: 15px;
+}
+/*footer*/
+footer{
+    background-color: lightpink;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.contact-info a:hover{
+    background-color: lightcoral;
+}
+/* responsive design */
+@media (max-width: 768px){
+    .navbar{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero h1{
+        font-size: 32px;
+    }
+    .project-container{
+        grid-template-columns: 1fr;
+    }
 }
